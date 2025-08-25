@@ -1,0 +1,11 @@
+C:\Users\az\source\repos\Ado_net_123\Lesson_FormDGV\bin\Debug\Lesson_FormDGV.exe.config
+C:\Users\az\source\repos\Ado_net_123\Lesson_FormDGV\bin\Debug\Lesson_FormDGV.exe
+C:\Users\az\source\repos\Ado_net_123\Lesson_FormDGV\bin\Debug\Lesson_FormDGV.pdb
+C:\Users\az\source\repos\Ado_net_123\Lesson_FormDGV\obj\Debug\Lesson_FormDGV.csproj.AssemblyReference.cache
+C:\Users\az\source\repos\Ado_net_123\Lesson_FormDGV\obj\Debug\Lesson_FormDGV.Form1.resources
+C:\Users\az\source\repos\Ado_net_123\Lesson_FormDGV\obj\Debug\Lesson_FormDGV.Properties.Resources.resources
+C:\Users\az\source\repos\Ado_net_123\Lesson_FormDGV\obj\Debug\Lesson_FormDGV.csproj.GenerateResource.cache
+C:\Users\az\source\repos\Ado_net_123\Lesson_FormDGV\obj\Debug\Lesson_FormDGV.csproj.CoreCompileInputs.cache
+C:\Users\az\source\repos\Ado_net_123\Lesson_FormDGV\obj\Debug\Lesson_FormDGV.exe
+C:\Users\az\source\repos\Ado_net_123\Lesson_FormDGV\obj\Debug\Lesson_FormDGV.pdb
+C:\Users\az\source\repos\Ado_net_123\Lesson_FormDGV\obj\Debug\Lesson_FormDGV.exe.config

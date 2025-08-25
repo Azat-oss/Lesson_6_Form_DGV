@@ -1,0 +1,7 @@
+C:\Users\az\source\repos\Ado_net_123\Lesson_6_LINQ\bin\Debug\Lesson_6_LINQ.exe.config
+C:\Users\az\source\repos\Ado_net_123\Lesson_6_LINQ\bin\Debug\Lesson_6_LINQ.exe
+C:\Users\az\source\repos\Ado_net_123\Lesson_6_LINQ\bin\Debug\Lesson_6_LINQ.pdb
+C:\Users\az\source\repos\Ado_net_123\Lesson_6_LINQ\obj\Debug\Lesson_6_LINQ.csproj.AssemblyReference.cache
+C:\Users\az\source\repos\Ado_net_123\Lesson_6_LINQ\obj\Debug\Lesson_6_LINQ.csproj.CoreCompileInputs.cache
+C:\Users\az\source\repos\Ado_net_123\Lesson_6_LINQ\obj\Debug\Lesson_6_LINQ.exe
+C:\Users\az\source\repos\Ado_net_123\Lesson_6_LINQ\obj\Debug\Lesson_6_LINQ.pdb

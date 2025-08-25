@@ -1,0 +1,8 @@
+C:\Users\az\source\repos\Ado_net_123\Ado_net_123\bin\Debug\Ado_net_123.exe.config
+C:\Users\az\source\repos\Ado_net_123\Ado_net_123\bin\Debug\Ado_net_123.exe
+C:\Users\az\source\repos\Ado_net_123\Ado_net_123\bin\Debug\Ado_net_123.pdb
+C:\Users\az\source\repos\Ado_net_123\Ado_net_123\obj\Debug\Ado_net_123.csproj.AssemblyReference.cache
+C:\Users\az\source\repos\Ado_net_123\Ado_net_123\obj\Debug\Ado_net_123.csproj.CoreCompileInputs.cache
+C:\Users\az\source\repos\Ado_net_123\Ado_net_123\obj\Debug\Ado_net_123.exe
+C:\Users\az\source\repos\Ado_net_123\Ado_net_123\obj\Debug\Ado_net_123.pdb
+C:\Users\az\source\repos\Ado_net_123\Ado_net_123\obj\Debug\Ado_net_123.exe.config

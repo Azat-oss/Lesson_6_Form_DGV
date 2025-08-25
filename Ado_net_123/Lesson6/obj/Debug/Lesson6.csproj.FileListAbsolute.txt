@@ -1,0 +1,11 @@
+C:\Users\az\source\repos\Ado_net_123\Lesson6\bin\Debug\Lesson6.exe.config
+C:\Users\az\source\repos\Ado_net_123\Lesson6\bin\Debug\Lesson6.exe
+C:\Users\az\source\repos\Ado_net_123\Lesson6\bin\Debug\Lesson6.pdb
+C:\Users\az\source\repos\Ado_net_123\Lesson6\obj\Debug\Lesson6.csproj.AssemblyReference.cache
+C:\Users\az\source\repos\Ado_net_123\Lesson6\obj\Debug\Lesson6.Form1.resources
+C:\Users\az\source\repos\Ado_net_123\Lesson6\obj\Debug\Lesson6.Properties.Resources.resources
+C:\Users\az\source\repos\Ado_net_123\Lesson6\obj\Debug\Lesson6.csproj.GenerateResource.cache
+C:\Users\az\source\repos\Ado_net_123\Lesson6\obj\Debug\Lesson6.csproj.CoreCompileInputs.cache
+C:\Users\az\source\repos\Ado_net_123\Lesson6\obj\Debug\Lesson6.exe
+C:\Users\az\source\repos\Ado_net_123\Lesson6\obj\Debug\Lesson6.pdb
+C:\Users\az\source\repos\Ado_net_123\Lesson6\obj\Debug\Lesson6.exe.config
